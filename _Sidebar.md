@@ -6,7 +6,7 @@
 #### Deploying on:
 
 - [MareNostrum 4](MareNostrum4)
-- [Nord 3](Nord_3)
+- [Nord 3](Nord3)
 - [VEGA](VEGA)
 
 ### The manual
