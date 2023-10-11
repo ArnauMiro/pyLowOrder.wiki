@@ -1,6 +1,6 @@
 ### The basics
 
-- [Installation and prerequisites](Installation)
+- [Deployment and prerequisites](Deployment)
 
 ### The manual
 
