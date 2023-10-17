@@ -19,7 +19,7 @@ TUNE = skylake
 ## Versions of the libraries
 #
 LAPACK_VERS   = 3.9.0
-FFTW_VERS     = 3.3.9
+FFTW_VERS     = 3.3.8
 NFFT_VERS     = 3.5.2
 OPENBLAS_VERS = 0.3.17
 ONEAPI_VERS   = 2021.3
@@ -28,13 +28,33 @@ For a pre OneAPI version of MKL use
 ```Makefile
 ## Options
 #
-PLATFORM      = MN4_MKL
+PLATFORM      = MN4
+VECTORIZATION = ON
+OPENMP_PARALL = OFF
+USE_MKL       = ON
+FORCE_GCC     = OFF
+DEBUGGING     = OFF
+USE_GESVD     = OFF
+
+## Optimization, host and CPU type
+#
+OPTL = 3
+HOST = Host
+TUNE = skylake
+
+## Versions of the libraries
+#
+LAPACK_VERS   = 3.9.0
+FFTW_VERS     = 3.3.8
+NFFT_VERS     = 3.5.2
+OPENBLAS_VERS = 0.3.17
+ONEAPI_VERS   = 2017.4
 ```
 The modules necessary to run pyLOM are:
 ```bash
-module load intel/2020.1 impi/2018.4 mkl/2020.1 python/3.7.4 hdf5/1.8.19
+module load intel/2020.1 impi/2018.4 mkl/2021.3 python/3.7.4 hdf5/1.8.19
 ```
-While different combinations of *intel*, *impi* and *mkl* are possible, *python* and *hdf5* are recommended to follow the versions specified here.
+While different combinations of *intel*, *impi* and *mkl* are possible, *python* and *hdf5* are recommended to follow the versions specified here. Note that the versions of the libraries might need to be changed when loading different modules than the ones specified here.
 Then, use
 ```bash
 make deps requirements
