@@ -6,6 +6,7 @@
 #### Deploying on:
 
 - [MareNostrum 4 Intel](MareNostrum4-Intel)
+- [MareNostrum 4 gcc](MareNostrum4-gcc)
 - [Nord 3](Nord3)
 
 ### The manual
