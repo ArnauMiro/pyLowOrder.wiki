@@ -45,6 +45,18 @@ conda activate my_env
 ```
 Then just follow the instructions as stated above.
 
+#### Virtual environment without conda
+
+A virtual environment without conda can be created using python:
+```bash
+python -m venv /path/to/new/virtual/environment
+. /path/to/new/virtual/environment/bin/activate
+```
+The proceeding is then identical to what has been specified so far and the python path to the virtual environment must be added to the current python path:
+```bash
+export PYTHONPATH=~/.local/lib/python3.7/site-packages:$PYTHONPATH
+```
+
 ### A note on h5py and h5pyp
 The *h5py* package is needed in order to have most of the functionality of pyLOM, however, it is not included in the requirements of pyLOM since it is not an essential package. The following instructions are intended for users to compile and obtain the parallel *h5py* package for pyLOM. Note that the serial *h5py* will also work, however, its parallel capabilities will be deactivated.
 
