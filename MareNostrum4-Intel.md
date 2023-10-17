@@ -9,6 +9,7 @@ USE_MKL       = ON
 FORCE_GCC     = OFF
 DEBUGGING     = OFF
 USE_GESVD     = OFF
+USE_COMPILED  = ON
 
 ## Optimization, host and CPU type
 #
@@ -35,6 +36,7 @@ USE_MKL       = ON
 FORCE_GCC     = OFF
 DEBUGGING     = OFF
 USE_GESVD     = OFF
+USE_COMPILED  = ON
 
 ## Optimization, host and CPU type
 #
