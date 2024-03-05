@@ -1,6 +1,7 @@
 ### The basics
 
 - [Deployment and prerequisites](Deployment)
+- [Virtual environment](Virtual)
 - [Deployment using PyPi](PyPi)
 
 #### Deploying on:
