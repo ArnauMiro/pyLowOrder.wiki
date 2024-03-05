@@ -21,62 +21,16 @@ make install
 ```
 to install the tool.
 
+For development or github integration purposes it is recommended to install under development mode using
+```bash
+make install_dev
+```
+
 ### Compilers
 
 Compilation in a Linux machine (Ubuntu 18.04 or Ubuntu 20.04) is recommended. The packages needed to compile and run the code are (run them in your terminal):
 ```bash
-sudo apt install make
+sudo apt install make cmake
 sudo apt install python3 python3-pip
 sudo apt install openmpi-bin libopenmpi-dev
-```
-
-### Virtual environment
-
-The package can be installed in a Python virtual environement to avoid messing with the system Python installation.
-Next, we will use [Conda](https://docs.conda.io/projects/conda/en/latest/index.html) for this purpose.
-Assuming that Conda is already installed, we can create a virtual environment with a specific python version and name (`my_env`) using
-```bash
-conda create -n my_env python=3.8
-```
-The environment is placed in `~/.conda/envs/my_env`.
-Next we activate it be able to install packages using `conda` itself or another Python package manager in the environment directory:
-```bash
-conda activate my_env
-```
-Then just follow the instructions as stated above.
-
-#### Virtual environment without conda
-
-A virtual environment without conda can be created using python:
-```bash
-python -m venv /path/to/new/virtual/environment
-. /path/to/new/virtual/environment/bin/activate
-```
-The proceeding is then identical to what has been specified so far and the python path to the virtual environment must be added to the current python path:
-```bash
-export PYTHONPATH=~/.local/lib/python3.7/site-packages:$PYTHONPATH
-```
-
-### A note on h5py and h5pyp
-The *h5py* package is needed in order to have most of the functionality of pyLOM, however, it is not included in the requirements of pyLOM since it is not an essential package. The following instructions are intended for users to compile and obtain the parallel *h5py* package for pyLOM. Note that the serial *h5py* will also work, however, its parallel capabilities will be deactivated.
-
-#### Using PIP
-In order to obtain the serial *h5py* simply do:
-```bash
-pip install h5py
-```
-The parallel version can be installed by doing:
-```bash
-pip install h5pyp
-```
-Note that *h5pyp* will seem to fail to build using wheel but should go forward and compile.
-
-#### Manual install
-The package *h5py* can be manually installed with parallel support provided the right libraries are in the system. To get them use:
-```bash
-sudo apt install libhdf5-mpi-dev
-```
-or make sure that the environment variable **HDF5_DIR** is pointing to your *hdf5* installation. Then install *h5py* from pip (or the [github package](https://github.com/h5py/h5py)) using:
-```bash
-CC=mpicc HDF5_MPI="ON" pip install --no-binary=h5py h5py
 ```
