@@ -26,7 +26,7 @@ For development or github integration purposes it is recommended to install unde
 make install_dev
 ```
 
-### Compilers
+### Prerequisites
 
 Compilation in a Linux machine (Ubuntu 18.04 or Ubuntu 20.04) is recommended. The packages needed to compile and run the code are (run them in your terminal):
 ```bash
