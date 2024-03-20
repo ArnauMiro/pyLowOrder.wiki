@@ -6,7 +6,7 @@
 
 #### Deploying on:
 
-- [MareNostrum 5 Intel](MareNostrum5-Intel)
+- [MareNostrum 5 GPP](MareNostrum5-GPP)
 - [MareNostrum 4 Intel](MareNostrum4-Intel)
 - [MareNostrum 4 gcc](MareNostrum4-gcc)
 - [Nord 3](Nord3)
