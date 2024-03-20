@@ -31,6 +31,7 @@ The modules necessary to run pyLOM are:
 module load intel/2023.2.0 impi/2021.10.0 oneapi/2023.2.0 python/3.12.1 hdf5/1.14.1-2 mkl/2023.2.0
 ```
 While different combinations of *intel*, *impi* and *mkl* are possible, *python* and *hdf5* are recommended to follow the versions specified here. Note that the versions of the libraries might need to be changed when loading different modules than the ones specified here.
+*Note that, for now, the zip file for nfft must be downloaded on the host machine and set inside the "Deps/" folder until the machine has internet access.*
 Then, use
 ```bash
 make deps requirements
