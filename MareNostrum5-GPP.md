@@ -2,7 +2,7 @@ Deployment in MareNostrum 5 GPP is done using the classical steps for **pyLOM** 
 ```Makefile
 ## Options
 #
-PLATFORM      = MN5
+PLATFORM      = MN5_GPP
 VECTORIZATION = ON
 OPENMP_PARALL = OFF
 USE_MKL       = ON
