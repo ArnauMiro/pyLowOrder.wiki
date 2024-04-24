@@ -16,7 +16,7 @@ USE_COMPILED  = ON
 #
 OPTL = 3
 HOST = Host
-TUNE = skylake
+TUNE = sapphirerapids
 
 ## Versions of the libraries
 #
