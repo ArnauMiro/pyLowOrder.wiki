@@ -1,3 +1,5 @@
+NOTE: please be advised that MareNostrum 4 has been decommissioned.
+
 Deployment in MareNostrum 4 is done using the classical steps for **pyLOM** and adapting the *options.cfg* as follows:
 ```Makefile
 ## Options
