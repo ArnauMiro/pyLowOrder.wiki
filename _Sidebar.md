@@ -12,6 +12,8 @@
 - [Nord 3](Nord3)
 - [Flexo](Flexo)
 
-### The manual
+### Contributing
+
+- [Adding a new model](Adding-a-new-model)
 
 ### Some examples
