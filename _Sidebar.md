@@ -11,6 +11,7 @@
 - [MareNostrum 4 gcc](MareNostrum4-gcc)
 - [Nord 3](Nord3)
 - [Flexo](Flexo)
+- [Dardel](Dardel)
 
 ### Contributing
 
