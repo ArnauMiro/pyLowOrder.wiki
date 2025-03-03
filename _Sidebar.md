@@ -3,10 +3,12 @@
 - [Deployment and prerequisites](Deployment)
 - [Virtual environment](Virtual-environment)
 - [Deployment using PyPi](PyPi)
+- [GPU support](GPU-support)
 
 ### Deploying on:
 
 - [MareNostrum 5 GPP](MareNostrum5-GPP)
+- [MareNostrum 5 ACC](MareNostrum5-ACC)
 - [MareNostrum 4 Intel](MareNostrum4-Intel)
 - [MareNostrum 4 gcc](MareNostrum4-gcc)
 - [Nord 3](Nord3)
