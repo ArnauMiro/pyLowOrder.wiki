@@ -3,7 +3,6 @@
 - [Deployment and prerequisites](Deployment)
 - [Virtual environment](Virtual-environment)
 - [Deployment using PyPi](PyPi)
-- [GPU support](GPU-support)
 
 ### Deploying on:
 
