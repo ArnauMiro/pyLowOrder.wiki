@@ -18,5 +18,6 @@
 
 - [pyLOM dataset details](pyLOM-dataset)
 - [Adding a new model](Adding-a-new-model)
+- [Code documentation](Code-documentation) 
 
 ### Some examples
