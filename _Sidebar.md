@@ -11,7 +11,6 @@
 - [MareNostrum 5 ACC](MareNostrum5-ACC)
 - [MareNostrum 4 Intel](MareNostrum4-Intel)
 - [MareNostrum 4 gcc](MareNostrum4-gcc)
-- [Nord 3](Nord3)
 - [Flexo](Flexo)
 - [Dardel](Dardel)
 
