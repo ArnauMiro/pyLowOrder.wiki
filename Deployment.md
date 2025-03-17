@@ -27,15 +27,17 @@ make install_dev
 ```
 
 #### GPU support
-NOTE: this is only available in the `devel_gpu` branch for the moment.
-
 GPU support is achieved through [cupy](https://cupy.dev) on the non-compiled version. To access the GPU simply change the _options.cfg_ file to:
 ```bash
 USE_COMPILED  = OFF
 ```
-then deploy normally as instructed above, only ensuring that the requirements are met
+also make sure that the corrrect **cupy** version is installed. This can be found in the *requirements_cupy.txt* and it actually reads as
+```
+cupy-cuda12x
+```
+that is, install **cupy** package with CUDA 12 support. Other supported systems can be found at [PyPI](https://pypi.org/search/?q=cupy). Then deploy normally as instructed above, ensuring that the requirements are met
 ```bash
-make requirements
+make requirements_cupy
 ```
 
 ### Prerequisites
@@ -65,6 +67,5 @@ CC=mpicc HDF5_MPI="ON" pip install --no-binary=h5py h5py
 ```
 
 #### Cupy
-NOTE: this is only available in the `devel_gpu` branch for the moment.
 
-The *cupy* package is needed in order to access the GPU. The standard distribution of cupy is included in the requirements. Thus, you may need a specific build tailored to your system. Please check the [cupy documentation](https://docs.cupy.dev/en/stable/install.html) for precompiled binaries for your system. We link with the standard *cupy* as we have no way to ensure at which system it will be deployed. If the *cupy* requirement gives any issues, it is recommended to be installed prior to pyLOM.
+The *cupy* package is needed in order to access the GPU. The standard distribution of *cupy* is included in the requirements. Thus, you may need a specific build tailored to your system. Please check the [cupy documentation](https://docs.cupy.dev/en/stable/install.html) for precompiled binaries for your system. We link with the standard `cupy-cuda12x` as we have no way to ensure at which system it will be deployed.
