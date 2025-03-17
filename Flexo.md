@@ -23,7 +23,6 @@ TUNE = skylake
 PYTHON = python3
 PIP    = pip3
 
-
 ## Versions of the libraries
 #
 ONEAPI_VERS   = 2021.4.0
