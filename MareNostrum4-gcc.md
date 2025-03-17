@@ -19,11 +19,17 @@ OPTL = 3
 HOST = Host
 TUNE = skylake
 
+## Python versions
+#
+PYTHON = python3
+PIP    = pip3
+
 ## Versions of the libraries
 #
 LAPACK_VERS   = 3.9.0
 FFTW_VERS     = 3.3.6
 NFFT_VERS     = 3.5.2
+KISSFFT_VERS  = 131.1.0
 OPENBLAS_VERS = 0.3.17
 ONEAPI_VERS   = 2021.3
 ```
@@ -46,11 +52,17 @@ OPTL = 3
 HOST = Host
 TUNE = skylake
 
+## Python versions
+#
+PYTHON = python3
+PIP    = pip3
+
 ## Versions of the libraries
 #
 LAPACK_VERS   = 3.9.0
 FFTW_VERS     = 3.3.6
 NFFT_VERS     = 3.5.2
+KISSFFT_VERS  = 131.1.0
 OPENBLAS_VERS = 0.3.17
 ONEAPI_VERS   = 2017.4
 ```
