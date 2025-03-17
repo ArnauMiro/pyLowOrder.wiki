@@ -2,7 +2,7 @@
 
 - [Deployment and prerequisites](Deployment)
 - [Virtual environment](Virtual-environment)
-- [Deployment using PyPi](PyPi)
+- [Deployment using PyPI](PyPI)
 
 ### Deploying on:
 
