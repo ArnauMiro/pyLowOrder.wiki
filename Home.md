@@ -20,18 +20,6 @@ If you find this repository useful, please cite it:
   url       = {https://github.com/ArnauMiro/UPM_BSC_LowOrder},
 }
 ```
-## Cite the repo!
-If you find this repository useful, please cite it:
-```
-@misc{pyLOM,
-  author    = {Eiximeno, Benet and Begiashvili, Beka and Miro, Arnau and Valero, Eusebio and Lehmkuhl, Oriol},
-  title     = {pyLOM: Low order modelling in Python},
-  year      = {2022},
-  publisher = {Barcelona Supercomputing Center},
-  journal   = {GitHub repository},
-  url       = {https://github.com/ArnauMiro/UPM_BSC_LowOrder},
-}
-```
 The POD formulation used in this tool can be found in the following papers:
 
 Eiximeno, B., Miró, A., Cajas, J.C., Lehmkuhl, O., Rodriguez, I., 2022. On the Wake Dynamics of an Oscillating Cylinder via Proper Orthogonal Decomposition. Fluids 7, 292. https://doi.org/10.3390/fluids7090292
