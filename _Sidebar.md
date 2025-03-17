@@ -3,6 +3,7 @@
 - [Deployment and prerequisites](Deployment)
 - [Virtual environment](Virtual-environment)
 - [Deployment using PyPI](PyPI)
+- [User documentation](https://arnaumiro.github.io/pyLowOrder/)
 
 ### Deploying on:
 
