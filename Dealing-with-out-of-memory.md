@@ -4,8 +4,6 @@ Typically, we could get out of memory running the POD with the same number of pr
 
 So, the following example with the cylinder database can be submitted with: `mpirun -np 4 POD.py` (instead of `mpirun -np 1`):
 ```python
-import mpi4py
-mpi4py.rc.recv_mprobe = False
 import numpy as np
 import pyLOM
 
@@ -44,9 +42,6 @@ d.save('./DATASET.h5')
 
 Once we have this new dataset, we can reconstruct it `mpirun -np 1 reconstruct.py`:
 ```python
-from __future__ import print_function, division
-import mpi4py
-mpi4py.rc.recv_mprobe = False
 import numpy as np
 import pyLOM
 DATAMESH = './CYLINDER.h5'
