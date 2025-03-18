@@ -1,4 +1,4 @@
-### The basics
+### The basics:
 
 - [Deployment and prerequisites](Deployment)
 - [Virtual environment](Virtual-environment)
@@ -14,8 +14,9 @@
 - [Flexo](Flexo)
 - [Dardel](Dardel)
 
-### Contributing
+### Contributing:
 
 - [pyLOM dataset details](pyLOM-dataset)
 - [Adding a new model](Adding-a-new-model)
 - [Code documentation](Code-documentation) 
+- [Dealing with out of memory](Dealing-with-out-of-memory)
