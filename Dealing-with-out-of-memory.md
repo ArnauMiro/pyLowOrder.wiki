@@ -2,7 +2,7 @@ Getting out of memory is possible when using pyLOM’s functions for a big case,
 
 Typically, we could get out of memory running the POD with the same number of processors (NTASKS) as we have run the case. The POD can be run with a higher number of processors, and then save the dataset separately, so it can be reconstructed with the original number of processors, without ghost nodes (generated when a flow is reconstructed with a different number of processors).
 
-So, the following example with the cylinder database can be submitted with: `mpirun -np 4 POD.py` (instead of mpirun -np 1):
+So, the following example with the cylinder database can be submitted with: `mpirun -np 4 POD.py` (instead of `mpirun -np 1`):
 ```python
 import mpi4py
 mpi4py.rc.recv_mprobe = False
