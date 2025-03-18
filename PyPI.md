@@ -12,7 +12,7 @@ pip install pyLowOrder[cuda12x]
 ```
 Note that the `cuda12x` can be exchanged by:
 - `cuda` in order to trigger the non-compiled version of *cupy* so that it builds specifically for your system.
-- `rocm-4-0` in order to deploy a version of *cupy* tailored for ARM GPUs using ROCM.
+- `rocm-4-0` in order to deploy a version of *cupy* tailored for AMD GPUs using ROCM.
 
 ### Optional modules
 
