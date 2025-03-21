@@ -58,5 +58,5 @@ The *h5py* package is needed in order to have most of the functionality of pyLOM
 
 The package *h5py* can be manually installed with parallel support provided the right libraries are loaded. This was already handled with the previous module setup. Then install *h5py* from pip (or the [github package](https://github.com/h5py/h5py)) using:
 ```bash
-CC=mpicc HDF5_MPI="ON" pip install --no-binary=h5py h5py
+CC=mpicc HDF5_MPI="ON" pip install --no-binary=h5py --ignore-installed --no-deps h5py
 ```
