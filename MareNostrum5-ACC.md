@@ -10,7 +10,10 @@ USE_FFTW      = ON
 FORCE_GCC     = OFF
 DEBUGGING     = OFF
 USE_GESVD     = OFF
-USE_COMPILED  = OFF
+USE_COMPILED  = ON
+# Comma separated list of the modules to be compiled
+# if USE_COMPILED = ON
+MODULES_COMPILED = MATH.FFT
 
 ## Optimization, host and CPU type
 #
@@ -40,7 +43,7 @@ While different combinations of *intel*, *impi* and *mkl* are possible, *python*
 *Note that, for now, the zip file for nfft must be downloaded on the host machine and set inside the "Deps/" folder until the machine has internet access.*
 Then, use
 ```bash
-make requirements
+make deps requirements
 ```
 to install all the requirements;
 ```bash
