@@ -35,7 +35,7 @@ also make sure that the corrrect **cupy** version is installed. This can be foun
 ```
 cupy-cuda12x
 ```
-that is, install **cupy** package with CUDA 12 support. Other supported systems can be found at [PyPI](https://pypi.org/search/?q=cupy). Then deploy normally as instructed above, ensuring that the requirements are met
+that is, install **cupy** package with CUDA 12 support. Other supported systems can be found at [PyPI](https://pypi.org/search/?q=cupy). Note that your **cupy** version needs to match the supported version in your system. Then deploy normally as instructed above, ensuring that the requirements are met
 ```bash
 make requirements_cupy
 ```
