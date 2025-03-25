@@ -38,7 +38,7 @@ NFFT_VERS     = 3.5.2
 ```
 The modules necessary to run pyLOM are:
 ```bash
-module load gcc/11.2.0 openmpi/gcc11.2/4.1.6 mkl/2021.4.0 python/3.10.1/3.10.1-optimized_ssl hdf5/parallel/gcc11.2_ompi4.1.6/1.12.0
+module load gcc/11.2.0 openmpi/gcc11.2/4.1.6 mkl/2021.4.0 python/3.10.1/3.10.1-optimized_ssl hdf5/parallel/gcc11.2_ompi4.1.6/1.12.0 cmake/3.28.3
 ```
 While different combinations of *intel*, *impi* and *mkl* are possible, *python* and *hdf5* are recommended to follow the versions specified here. Note that the versions of the libraries might need to be changed when loading different modules than the ones specified here.
 Then, use
