@@ -63,3 +63,23 @@ The package *h5py* can be manually installed with parallel support provided the 
 ```bash
 CC=mpicc HDF5_MPI="ON" pip install --no-binary=h5py h5py
 ```
+
+## GPU support
+The GPUs available are AMD, so the setup to use them is a bit different.
+
+### pyLOM.NN usage (torch)
+A specific version of torch needs to be installed. Go to torch site [here](https://pytorch.org/get-started/locally/) and select the rocm version. Then copy the command and run it on the active environment.  
+
+### cupy suport (POD with GPUs)
+cupy needs a specific version too that supports rocm. Since the version of rocm installed on Flexo y the 6 and cupy at the moment of writing this only has official versions for rocm 4 and 5, you need to compile cupy from source. Following their [documentation](https://docs.cupy.dev/en/stable/install.html#building-cupy-for-rocm-from-source) the steps required are:
+
+First clone the repo with  
+`git clone --recursive https://github.com/cupy/cupy.git`
+and once inside it, run:
+```bash
+export CUPY_INSTALL_USE_HIP=1
+export ROCM_HOME=/opt/rocm
+export HCC_AMDGPU_TARGET=gfx90a
+pip install cupy
+```
+
