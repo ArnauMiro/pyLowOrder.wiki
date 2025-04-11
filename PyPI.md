@@ -27,7 +27,7 @@ where `module` can be exchanged by:
 - `optionals` will install some optional dependencies.
 
 ### MPI possible installation issues
-From mpi4py's PyPI page:
+pyLOM uses mpi4py for MPI bindings. From mpi4py's [PyPI page](https://pypi.org/project/mpi4py/):
 
 `Installing mpi4py from its source distribution (available at PyPI) or Git source code repository (available at GitHub) requires a C compiler and a working MPI implementation with development headers and libraries.`
 
