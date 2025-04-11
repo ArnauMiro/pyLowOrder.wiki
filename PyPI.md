@@ -26,8 +26,13 @@ where `module` can be exchanged by:
 - `GPR` will install the dependencies related with the **GPR** module of the tool.
 - `optionals` will install some optional dependencies.
 
-### Windows support
-On **Windows** (native) it's possible the dependencies of MPI aren't installed correctly. To fix this, one approach is to do so through conda-forge before installing the library:
+### MPI possible installation issues
+From mpi4py's PyPI page:
+
+`Installing mpi4py from its source distribution (available at PyPI) or Git source code repository (available at GitHub) requires a C compiler and a working MPI implementation with development headers and libraries.`
+
+If your machine doesn't have these (and it happens commonly in Windows systems), you need to install them. One valid approach through conda:
+
 ```bash
 conda install -c conda-forge compilers mpi4py
 pip install pyLowOrder
