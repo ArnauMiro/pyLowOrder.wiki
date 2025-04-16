@@ -74,3 +74,10 @@ Then, install cupy with CUDA 12 support with
 ```bash
 pip install cupy-cuda12x
 ```
+
+### Deploying the NN package
+
+To deploy the **NN** package in MN5 ACC simply add the proper requirements in the dependencies line
+```bash
+make deps requirements requirements_NN
+```
