@@ -9,6 +9,7 @@
 
 - [MareNostrum 5 GPP](MareNostrum5-GPP)
 - [MareNostrum 5 ACC](MareNostrum5-ACC)
+- [MareNostrum 5 ACC NVHPC](MareNostrum5-ACC-nvhpc)
 - [MareNostrum 4 Intel](MareNostrum4-Intel)
 - [MareNostrum 4 gcc](MareNostrum4-gcc)
 - [Flexo](Flexo)
